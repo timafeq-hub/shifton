@@ -1,0 +1,161 @@
+{
+  "name": "ShiftOn FandomFest 2025",
+  "short_name": "ShiftOn Fest",
+  "description": "Уникальный аниме-фестиваль в готическом стиле. Балл Сатаны - дефиле, косплей, готическая эстетика.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0B0A",
+  "theme_color": "#C72C48",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "ru-RU",
+  "dir": "ltr",
+  "categories": ["entertainment", "lifestyle", "social"],
+  
+  "icons": [
+    {
+      "src": "/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  
+  "shortcuts": [
+    {
+      "name": "Купить билеты",
+      "short_name": "Билеты",
+      "description": "Купить билеты на фестиваль",
+      "url": "/tickets",
+      "icons": [{ "src": "/icons/ticket-96x96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Программа",
+      "short_name": "Программа",
+      "description": "Расписание мероприятий",
+      "url": "/program",
+      "icons": [{ "src": "/icons/program-96x96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Дефиле",
+      "short_name": "Дефиле",
+      "description": "Регистрация на дефиле-конкурс",
+      "url": "/defile",
+      "icons": [{ "src": "/icons/defile-96x96.png", "sizes": "96x96" }]
+    }
+  ],
+  
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-home.png",
+      "type": "image/png",
+      "sizes": "1280x720",
+      "form_factor": "wide",
+      "label": "Главная страница"
+    },
+    {
+      "src": "/screenshots/mobile-home.png",
+      "type": "image/png",
+      "sizes": "390x844",
+      "form_factor": "narrow",
+      "label": "Главная страница на мобильном"
+    }
+  ],
+
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://shifton.fest"
+    }
+  ],
+
+  "prefer_related_applications": false,
+  
+  "protocol_handlers": [
+    {
+      "protocol": "web+shifton",
+      "url": "/handler?url=%s"
+    }
+  ],
+
+  "file_handlers": [
+    {
+      "action": "/defile/upload",
+      "accept": {
+        "image/*": [".jpg", ".jpeg", ".png", ".webp"],
+        "application/pdf": [".pdf"]
+      }
+    }
+  ],
+
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "image",
+          "accept": ["image/jpeg", "image/png", "image/webp"]
+        }
+      ]
+    }
+  },
+
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui", "browser"],
+  
+  "capture_links": "existing-client-navigate"
+}
